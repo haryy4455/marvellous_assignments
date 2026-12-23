@@ -5,7 +5,7 @@ def odd(a):
 
 def main():
     no = int(input("Enter number: "))
-    ans = odd(no)
+    odd(no)
 
 if __name__ == "__main__":
     main()

@@ -5,7 +5,7 @@ def even(a):
 
 def main():
     no = int(input("Enter number: "))
-    ans = even(no)
+    even(no)
 
 if __name__ == "__main__":
     main()
